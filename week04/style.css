@@ -125,6 +125,12 @@ body {
   border-radius: 50%;
   animation: spin 1s linear infinite;
 }
+/*ทำให้อยู่บรรทัดเดียวกัน ตัวหมุน + กำลังโหลด...*/
+.spinner, 
+.spinner + span {
+  display: inline-block;
+  vertical-align: middle;
+}
 /*สำหรับผู้ใช้ที่ปิดการเคลื่อนไหวในระบบปฏิบัติการ*/
 @media (prefers-reduced-motion: reduce) {
   .spinner {
